@@ -19,3 +19,4 @@ More features to be added. <br/>
 - SQLAlchemy
 - SQLite
 - Pydantic
+- Pytest and TestClient
