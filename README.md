@@ -11,7 +11,7 @@ More features to be added. <br/>
 - View an expense
 - View all expenses
 - View total expense of each category
-- Test cases for all features, in test_expenseAPI.py
+- Test cases for all features
 
 ### Tools used
 - Python
